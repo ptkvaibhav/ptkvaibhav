@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Resume PDF updated to the current version: Guidewire PSIRT role and achievements, Deloitte roles listed separately (Lead Solution Advisor, Advisory Solution Advisor, Advisory Associate Solution Advisor, Advisory Analyst).
+
 ## [3.0.0] - 2026-11-03
 
 A full redesign, a security review, and a repository clean-up. Released from [#125](https://github.com/ptkvaibhav/ptkvaibhav/pull/125) and the v3.0.0 release PR.
