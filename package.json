@@ -45,7 +45,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cyclonedx/cyclonedx-npm": "^6.0.0",
+    "@cyclonedx/cyclonedx-npm": "^7.0.1",
     "@eslint/eslintrc": "^3.3.7",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
